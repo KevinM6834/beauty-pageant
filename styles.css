@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", system-ui, sans-serif;
+  background: radial-gradient(circle at top, #ffe4f3 0%, #f7e7ff 35%, #f2d4fb 70%, #f5cbe8 100%);
+  color: #27212f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+}
+
+.page-wrap {
+  width: min(100%, 960px);
+  padding: 40px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 24px 80px rgba(34, 23, 57, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.hero {
+  text-align: center;
+  padding: 24px 12px 12px;
+}
+
+.crown {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3rem, 3.8vw, 4.8rem);
+  letter-spacing: -0.08em;
+}
+
+.subtitle {
+  margin: 16px auto 0;
+  max-width: 640px;
+  font-size: 1.1rem;
+  color: #5b4a6c;
+}
+
+.message-card {
+  margin-top: 32px;
+  padding: 34px 32px;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), #fff0f7);
+  border: 1px solid rgba(255, 197, 229, 0.86);
+}
+
+.message-card h2 {
+  margin: 0 0 14px;
+  font-size: 2rem;
+  color: #46305b;
+}
+
+.message-card p {
+  margin: 0;
+  line-height: 1.85;
+  color: #5e4c70;
+  font-size: 1.05rem;
+}
+
+.details {
+  margin-top: 26px;
+  display: inline-flex;
+  padding: 14px 22px;
+  border-radius: 999px;
+  background: rgba(240, 203, 241, 0.92);
+  color: #563c68;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.footer {
+  margin-top: 34px;
+  text-align: center;
+  color: #71587b;
+  font-size: 0.98rem;
+}
+
+@media (max-width: 600px) {
+  .page-wrap {
+    padding: 28px 18px;
+  }
+
+  .message-card {
+    padding: 26px 20px;
+  }
+}
